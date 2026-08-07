@@ -8,7 +8,9 @@ int main()
     float numero1 = 0, numero2 = 0, SumarNum = 0;
 
     do {
-        cout << "\n--- MENU ---" << endl;
+       cout << "\n=========================" << endl;
+        cout << "      MENU PRINCIPAL     " << endl;
+        cout << "=========================" << endl;
         cout << "1. Sumar numeros" << endl;
         cout << "2. Salir" << endl;
         cout << "Elige una opcion: ";
