@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {
     int opcion;
-    float numero1 = 0, numero2 = 0, resultadofinal = 0;
+    float numero1 = 0, numero2 = 0, SumarNum = 0;
 
     do {
         cout << "\n--- MENU ---" << endl;
@@ -20,8 +20,8 @@ int main()
             cout << "Ingresa el segundo valor a sumar: ";
             cin >> numero2;
             
-            resultadofinal = numero1 + numero2;
-            cout << "El resultado final es: " << resultadofinal << endl;
+            SumarNum = numero1 + numero2;
+            cout << "La suma de los dos numeros es: " << SumarNum << endl;
             }
          else 
 
