@@ -22,8 +22,17 @@ int main()
             
             resultadofinal = numero1 + numero2;
             cout << "El resultado final es: " << resultadofinal << endl;
-        }
-    } while (opcion != 2);
+            }
+         else 
+
+         if (opcion != 2)
+         {
+           cout << "Opcion no valida. Por favor, elige 1 o 2.";
+         }
+                  
+    } while (opcion !=2);
+
+    cout << "Saliendo del programa. Hasta luego!" << endl;
 
     return 0;
 }
