@@ -4,18 +4,26 @@ using namespace std;
  
 int main()
 {
-    float numero1,numero2,resultadofinal;
-    numero1=0;
-    numero2=0;
-    resultadofinal=0;
-    //Un valor que se le conoce como NaN conocido Not a Number
-    cout<<"Ingresa el primer valor a sumar: ";
-    cin>>numero1;
-    cout<<"Ingresa el segundo valor a sumar: ";
-    cin>>numero2;
- 
-    resultadofinal=numero1+numero2;
- 
-    cout<<"El resultado final es: "<<resultadofinal<<endl;
+    int opcion;
+    float numero1 = 0, numero2 = 0, resultadofinal = 0;
+
+    do {
+        cout << "\n--- MENU ---" << endl;
+        cout << "1. Sumar numeros" << endl;
+        cout << "2. Salir" << endl;
+        cout << "Elige una opcion: ";
+        cin >> opcion;
+
+        if (opcion == 1) {
+            cout << "Ingresa el primer valor a sumar: ";
+            cin >> numero1;
+            cout << "Ingresa el segundo valor a sumar: ";
+            cin >> numero2;
+            
+            resultadofinal = numero1 + numero2;
+            cout << "El resultado final es: " << resultadofinal << endl;
+        }
+    } while (opcion != 2);
+
     return 0;
-} 
+}
