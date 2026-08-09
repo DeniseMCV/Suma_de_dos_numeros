@@ -9,7 +9,7 @@ int main()
     float numero1 = 0, numero2 = 0, SumarNum = 0;
 
     do {
-      cout << "Bienvenido al programa de suma"<<;
+      cout << "Bienvenido al programa de suma"<< endl;
        cout << "\n=========================" << endl;
         cout << "      MENU PRINCIPAL     " << endl;
         cout << "=========================" << endl;
